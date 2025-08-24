@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Estrategia Poker PFR IP vs BB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Simulador para Practicar Estrategia de Poker</h1>
+    <p>Basado en ventaja de rango vs BB capado. Posición: BTN/CO. Pre-flop: Abres raise, BB call.</p>
+    
+    <div id="summary">
+        <h2>Resumen Ejecutivo</h2>
+        <p>Objetivo: Maximizar valor explotando rango capado del BB.</p>
+        <ul>
+            <li>Ventaja de rango: Tienes manos tops, BB no.</li>
+            <li>Líneas: Check, bet 26%, 52-67%, overbet 127-150%.</li>
+            <li>Explotación: Abusa de checks débiles del rival.</li>
+            <li>Equity/Blockers: Apuesta proyectos 4 outs+, usa blockers para faroles.</li>
+            <li>Ajustes: Seca (overbet), dinámica (neutro/check).</li>
+        </ul>
+    </div>
+    
+    <div id="scenario"></div>
+    <div id="options"></div>
+    <div id="feedback"></div>
+    <button onclick="startSimulation()">Iniciar Simulación</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
